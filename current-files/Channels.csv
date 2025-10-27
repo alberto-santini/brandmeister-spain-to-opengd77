@@ -1,0 +1,204 @@
+Channel Number,Channel Name,Channel Type,Rx Frequency,Tx Frequency,Bandwidth (kHz),Colour Code,Timeslot,Contact,TG List,DMR ID,TS1_TA_Tx,TS2_TA_Tx ID,RX Tone,TX Tone,Squelch,Power,Rx Only,Zone Skip,All Skip,TOT,VOX,No Beep,No Eco,APRS,Latitude,Longitude,Use Location
+1,DPMR1,Digital,	446.10312,	446.10312,,1,1,None,None,None,Off,Off,,,,P9,No,No,No,0,Off,No,No,None,4.2512,0.008,Yes
+2,DPMR2,Digital,	446.10937,	446.10937,,1,1,None,None,None,Off,Off,,,,P9,No,No,No,0,Off,No,No,None,4.2512,0.008,Yes
+3,DPMR3,Digital,	446.11562,	446.11562,,1,1,None,None,None,Off,Off,,,,P9,No,No,No,0,Off,No,No,None,4.2512,0.008,Yes
+4,DPMR4,Digital,	446.12187,	446.12187,,1,1,None,None,None,Off,Off,,,,P9,No,No,No,0,Off,No,No,None,4.2512,0.008,Yes
+5,DPMR5,Digital,	446.05625,	446.05625,,1,1,None,None,None,Off,Off,,,,P9,No,No,No,0,Off,No,No,None,4.2512,0.008,Yes
+6,DPMR6,Digital,	446.13437,	446.13437,,1,1,None,None,None,Off,Off,,,,P9,No,No,No,0,Off,No,No,None,4.2512,0.008,Yes
+7,DPMR7,Digital,	446.14062,	446.14062,,1,1,None,None,None,Off,Off,,,,P9,No,No,No,0,Off,No,No,None,4.2512,0.008,Yes
+8,DPMR8,Digital,	446.14687,	446.14687,,1,1,None,None,None,Off,Off,,,,P9,No,No,No,0,Off,No,No,None,4.2512,0.008,Yes
+9,PMR-1,Analogue,	446.00625,	446.00625,25,,,,,,,,None,None,Disabled,P9,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+10,PMR-2,Analogue,	446.01875,	446.01875,25,,,,,,,,None,None,Disabled,P9,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+11,PMR-3,Analogue,	446.03125,	446.03125,25,,,,,,,,None,None,Disabled,P9,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+12,PMR-4,Analogue,	446.04375,	446.04375,25,,,,,,,,None,None,Disabled,P9,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+13,PMR-5,Analogue,	446.05625,	446.05625,25,,,,,,,,None,None,Disabled,P9,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+14,PMR-6,Analogue,	446.06875,	446.06875,25,,,,,,,,None,None,Disabled,P9,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+15,PMR-7,Analogue,	446.08125,	446.08125,25,,,,,,,,None,None,Disabled,P9,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+16,PMR-8,Analogue,	446.09375,	446.09375,25,,,,,,,,None,None,Disabled,P9,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+17,PMR-9,Analogue,	446.10625,	446.10625,25,,,,,,,,None,None,40%,Master,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+18,PMR-10,Analogue,	446.11875,	446.11875,25,,,,,,,,None,None,40%,Master,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+19,PMR-11,Analogue,	446.13125,	446.13125,25,,,,,,,,None,None,40%,Master,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+20,PMR-12,Analogue,	446.14375,	446.14375,25,,,,,,,,None,None,40%,Master,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+21,PMR-13,Analogue,	446.15625,	446.15625,25,,,,,,,,None,None,40%,Master,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+22,PMR-14,Analogue,	446.16875,	446.16875,25,,,,,,,,None,None,40%,Master,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+23,PMR-15,Analogue,	446.18125,	446.18125,25,,,,,,,,None,None,40%,Master,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+24,PMR-16,Analogue,	446.19375,	446.19375,25,,,,,,,,None,None,40%,Master,No,No,No,180,Off,No,No,None,4.2512,0.008,Yes
+25,DMR 439.000,Digital,	439.00000,	439.00000,,1,2,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,180,Off,No,No,None,0.128,0.008,Yes
+26,DMR 433.000,Digital,	433.00000,	433.00000,,1,2,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,180,Off,No,No,None,0.128,0.008,Yes
+27,DMR 430.000,Digital,	430.00000,	430.00000,,1,2,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,180,Off,No,No,None,0.128,0.008,Yes
+28,R0,Analogue,	145.60000,	145.00000,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,0,Off,No,No,None,4.2512,0.0336,Yes
+29,R1,Analogue,	145.62500,	145.02500,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,0,Off,No,No,None,4.2512,0.0336,Yes
+30,R2,Analogue,	145.65000,	145.05000,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,0,Off,No,No,None,4.2512,0.0336,Yes
+31,R3,Analogue,	145.67500,	145.07500,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,0,Off,No,No,None,4.2512,0.0336,Yes
+32,R4,Analogue,	145.70000,	145.10000,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,0,Off,No,No,None,4.2512,0.0336,Yes
+33,R5,Analogue,	145.72500,	145.12500,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,0,Off,No,No,None,4.2512,0.0336,Yes
+34,R6,Analogue,	145.75000,	145.15000,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,0,Off,No,No,None,4.2512,0.0336,Yes
+35,R7,Analogue,	145.77500,	145.17500,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,0,Off,No,No,None,4.2512,0.0336,Yes
+36,145.550 FM,Analogue,	145.55000,	145.55000,25,,,,,,,,None,None,Disabled,P9,No,No,No,0,Off,No,No,None,1.3251,0.008,Yes
+37,RU98 PALLEJA,Analogue,	439.35000,	431.75000,12.5,,,,,,,,None,71.9,Disabled,Master,No,No,No,180,Off,No,No,None,41.4184,1.9869,Yes
+38,RU70,Analogue,	438.65000,	431.05000,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,0,Off,No,No,None,4.2512,0.0336,Yes
+39,RU71,Analogue,	438.67500,	431.07500,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,0,Off,No,No,None,4.2512,0.0336,Yes
+40,RU72,Analogue,	438.70000,	431.10000,12.5,,,,,,,,None,None,Disabled,Master,No,No,No,180,Off,No,No,None,4.2512,0.0336,Yes
+41,RU73,Analogue,	438.72500,	431.12500,12.5,,,,,,,,None,None,Disabled,Master,No,No,No,180,Off,No,No,None,4.2512,0.0336,Yes
+42,RU75,Analogue,	438.77500,	431.17500,12.5,,,,,,,,88.5,None,Disabled,Master,No,No,No,180,Off,No,No,None,4.2512,0.0336,Yes
+43,RU78,Analogue,	438.85000,	431.25000,12.5,,,,,,,,None,None,Disabled,Master,No,No,No,180,Off,No,No,None,4.2512,0.0336,Yes
+44,RU80,Analogue,	438.90000,	431.30000,12.5,,,,,,,,77.0,None,Disabled,Master,No,No,No,180,Off,No,No,None,4.2512,0.0336,Yes
+45,RU84,Analogue,	439.00000,	431.40000,12.5,,,,,,,,None,77.0,Disabled,Master,No,No,No,180,Off,No,No,None,4.2512,0.0336,Yes
+46,EA3RCA Salou,Digital,	144.83750,	144.23750,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,41.0699,1.1491,Yes
+47,EA3RCH CERDANYOL,Digital,	438.38750,	430.78750,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,41.4887,2.1421,Yes
+48,EA4URA GETAFE,Digital,	438.25000,	430.65000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,40.3044,-3.7568,Yes
+49,C30D Andorra,Digital,	438.40000,	430.80000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+50,ED1ZAJ Verin,Digital,	438.30000,	430.70000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.038,-7.3507,Yes
+51,ED1ZBL Rioja,Digital,	438.25000,	430.65000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+52,ED1ZAS San Marti,Digital,	438.22500,	430.62500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,43.4587,-5.6696,Yes
+53,ED1YBQ+ Bejar,Digital,	438.65000,	431.05000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+54,ED1ZAU Oviedo,Digital,	438.50000,	430.90000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,43.3839,-5.8793,Yes
+55,ED1ZAW LEON,Digital,	438.40000,	430.80000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.8529,-5.1941,Yes
+56,ED1ZAK Burgos,Digital,	438.65000,	446.25000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.3151,-3.6601,Yes
+57,ED1ZAB Salamanca,Digital,	438.50000,	430.90000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,40.9505,-5.6685,Yes
+58,ED1YBT BURGOS,Digital,	438.45000,	430.85000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.2561,-3.245,Yes
+59,ED1ZAK+ Burgos,Digital,	145.58750,	144.98750,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+60,ED1ZBI Ourense,Digital,	438.50000,	430.90000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.3583,-7.8296,Yes
+61,ED1ZBH orense,Digital,	438.57500,	430.97500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+62,ED1ZAR Monte Fon,Digital,	438.50000,	430.90000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+63,ED1ZAX Monte Xia,Digital,	438.52500,	430.92500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+64,ED1YAF+ AVILA,Digital,	438.47500,	430.87500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+65,ED1ZBG Orense,Digital,	438.55000,	430.95000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+66,ED1ZBH Ourense,Digital,	438.57500,	430.97500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.2584,-7.3018,Yes
+67,ED1ZAS Gijon,Digital,	438.40000,	430.80000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,43.4345,-5.5913,Yes
+68,ED1YBM ONCALA,Digital,	439.30000,	431.70000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+69,ED1ZAH Pedro Car,Digital,	438.45000,	430.85000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,43.4831,-8.2033,Yes
+70,ED1ZBC Resquilon,Digital,	438.52500,	430.92500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,43.3947,-4.827,Yes
+71,ED1ZBF Seguencu,Digital,	438.47500,	430.87500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,43.3194,-5.1125,Yes
+72,ED1YAN+ Palencia,Digital,	438.25000,	430.65000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+73,ED1ZBB Palencia,Digital,	438.52500,	430.92500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+74,ED1ZBB+ Palencia,Digital,	145.57500,	144.97500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+75,ED1ZAY Gorfoli,Digital,	438.30000,	430.70000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,43.4912,-5.9425,Yes
+76,ED1YAN Palencia,Digital,	145.57500,	144.97500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+77,ED1YCB Monte Cad,Digital,	438.27500,	430.67500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.8288,-4.4473,Yes
+78,ED1ZBA Monte Cad,Digital,	438.27500,	430.67500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+79,ED1ZBA+ Monte Ca,Digital,	145.58750,	144.98750,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+80,ED1YBA Avila,Digital,	438.20000,	430.60000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,40.4761,-4.8031,Yes
+81,ED1YAL+ Zamora,Digital,	430.75000,	438.35000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+82,ED1YBW+ IN52PH,Digital,	145.72500,	138.12500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+83,EA1RKE+ IN52TQ,Digital,	438.32500,	430.72500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+84,ED1ZBJ LEON,Digital,	438.22500,	430.62500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+85,ED2YAV Bilbao,Digital,	438.40000,	430.80000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+86,ED2ZAL Huesca,Digital,	438.25000,	430.65000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+87,ED2ZAN Huesca,Digital,	438.35000,	430.75000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+88,ED2ZAM Monzon,Digital,	438.50000,	430.90000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+89,ED2ZAD Vizcalla,Digital,	438.22500,	430.62500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+90,ED2ZAC+ Bilbao I,Digital,	438.20000,	430.60000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+91,ED2YAO Bilbao,Digital,	438.95000,	431.35000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+92,ED2YAR Navarra,Digital,	438.30000,	430.70000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+93,ED2YAK Huesca,Digital,	438.25000,	430.65000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.3417,-0.6167,Yes
+94,ED2ZAH Zaragoza,Digital,	438.40000,	430.80000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,41.5922,-1.0984,Yes
+95,ED2ZAK San Sebas,Digital,	430.67500,	438.27500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.3417,-0.6167,Yes
+96,ED2YAD La Garbea,Digital,	438.42500,	430.82500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+97,ED2YAA Laudio,Digital,	439.97500,	439.97500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+98,ED2YAB Laudio,Digital,	438.20000,	445.80000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+99,ED2YAP Gasteiz,Digital,	145.65000,	145.05000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+100,ED2YAQ Urdingain,Digital,	438.42500,	430.82500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.9719,-2.5344,Yes
+101,ED2ZAE Vitoria-G,Digital,	438.50000,	430.90000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+102,ED2ZAF Arnotegi,Digital,	438.52500,	430.92500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+103,ED2YAE Monte Oiz,Digital,	438.32500,	430.72500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,43.2281,-2.5941,Yes
+104,ED2ZAI GIPUZKOA,Digital,	438.37500,	430.77500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+105,ED2ZAG+ Arrieta,Digital,	438.25000,	430.65000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+106,ED2YAQ Urdingain,Digital,	145.77500,	145.17500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+107,ED2ZAJ LAGUARDIA,Digital,	438.52500,	430.92500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.5532,-2.5844,Yes
+108,ED2ZAA Zaragoza,Digital,	438.20000,	430.60000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,41.6351,-0.8996,Yes
+109,ED3YAZ Girona,Digital,	438.28700,	430.68700,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+110,EA3DKP+ Roses,Digital,	439.00000,	431.40000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+111,ED3ZAQ Castellar,Digital,	438.52500,	430.92500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,41.6292,2.1013,Yes
+112,ED3YAC+ Castella,Digital,	438.80000,	431.20000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,41.6138,2.0875,Yes
+113,ED3ZAK TIBIDABO,Digital,	438.41250,	430.81250,,1,2,Parrot,None,None,Off,Off,,,,P8,No,No,No,180,Off,No,No,None,41.423,2.119,Yes
+114,ED3ZAN Rocacorba,Digital,	145.58750,	144.98750,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.2705,2.9524,Yes
+115,ED3ZAH+ Montserr,Digital,	439.00000,	431.40000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+116,ED3YAI+ Tosa Alp,Digital,	439.37500,	431.77500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+117,ED3YAY+ LLeida,Digital,	438.41250,	430.81250,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+118,ED3ZAN+ Castella,Digital,	438.31250,	430.71250,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+119,ED3YAK BARCELONA,Digital,	438.36250,	430.76250,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+120,ED3ZAA+ Montseny,Digital,	438.20000,	430.60000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+121,ED3YAP Figueres,Digital,	438.51250,	430.91250,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,42.0707,2.6864,Yes
+122,ED3ZAR Almoster-,Digital,	438.45000,	430.85000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,41.1928,1.1061,Yes
+123,ED3ZAR Almoster,Digital,	144.68750,	144.68750,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+124,ED3ZAS Esparregu,Digital,	438.50000,	430.90000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+125,ED3YAN MONTJUIC,Digital,	438.46250,	430.86250,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,180,Off,No,No,None,41.362,2.1629,Yes
+126,ED3YAV+ Montsec,Digital,	438.75000,	438.75000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+127,ED3YAI+ Tosa dAl,Digital,	145.71250,	145.11250,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+128,ED3ZAT Tortosa,Digital,	438.26250,	430.66250,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,40.8547,0.6509,Yes
+129,ED3ZAS Esparregu,Digital,	438.50000,	430.90000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,41.5341,1.8711,Yes
+130,ED3ZAG+ Garraf,Digital,	438.23750,	430.63750,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+131,ED3YBD PALLEJA,Digital,	438.36250,	430.76250,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,180,Off,No,No,None,41.4184,1.9869,Yes
+132,ED3YAI+ Tosa dAl,Digital,	438.43750,	430.83750,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+133,ED3YAB+ Montserr,Digital,	439.41250,	431.81250,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+134,ED3YAD SABADELL,Digital,	438.97500,	431.37500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,180,Off,No,No,None,41.5559,2.1025,Yes
+135,ED3YBC Girona,Digital,	438.70000,	431.10000,,1,1,None,All,None,APRS+Text,APRS+Text,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+136,ED3ZAU Tarragona,Digital,	438.51250,	430.91250,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,41.1275,1.2525,Yes
+137,ED3YBB Palamos,Digital,	145.75000,	145.15000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+138,ED3YBE+ Almoster,Digital,	438.22500,	430.62500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+139,ED4ZAG VILLAVERD,Digital,	438.30000,	430.70000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,40.333,-3.708,Yes
+140,ED4ZAC In60xa,Digital,	438.30000,	430.70000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,40.3329,-3.7051,Yes
+141,ED4ZAD CUENCA,Digital,	438.42500,	430.82500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,40.0862,-2.1207,Yes
+142,ED4ZAC+ In60xa,Digital,	438.52500,	430.92500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+143,ED4YAO+ Plasenci,Digital,	145.62500,	146.22500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+144,ED4ZAI ALCALA H.,Digital,	438.27500,	430.67500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,40.4565,-3.4074,Yes
+145,ED4ZAB CACERES,Digital,	438.32500,	430.72500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,39.7139,-5.7471,Yes
+146,ED4ZAH GUADARRAM,Digital,	438.32500,	430.72500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,40.713,-4.1386,Yes
+147,ED4YAS+ Salvatie,Digital,	438.50000,	430.90000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+148,ED4ZAE TALAVERA,Digital,	438.25000,	430.65000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,40.1526,-4.7448,Yes
+149,ED4ZAA LACABRERA,Digital,	438.47500,	430.87500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,40.8794,-3.6015,Yes
+150,ED4ZAC+ In60xa,Digital,	438.70000,	446.30000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+151,ED4YAP IM69tl,Digital,	439.00000,	431.40000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,39.4674,-6.3786,Yes
+152,ED4ZAF COSLADA,Digital,	438.50000,	430.90000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+153,ED5ZAH Chinchill,Digital,	438.50000,	430.90000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,38.9198,-1.7177,Yes
+154,ED5ZAE+ San Javi,Digital,	400.00000,	392.40000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+155,ED5ZAJ Alicante,Digital,	438.50000,	430.90000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,38.372,-0.5051,Yes
+156,EA5ERC+ Chert Ca,Digital,	438.26250,	430.66250,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+157,ED5ZAB Alt del P,Digital,	438.42500,	430.82500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,39.691,-0.3995,Yes
+158,ED5ZAL+ Albacete,Digital,	438.22500,	430.62500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+159,ED5YAL+ Murcia,Digital,	438.52500,	430.92500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+160,ED5YBC ALICANTE,Digital,	438.35000,	430.75000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+161,ED5ZAK Sierra Es,Digital,	438.25000,	430.65000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+162,ED5ZAM ALICANTE,Digital,	438.35000,	430.75000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,38.2744,-0.8872,Yes
+163,ED5ZAN MURCIA,Digital,	438.25000,	430.65000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,37.8666,-1.5666,Yes
+164,ED5YAT+ Aguilas,Digital,	145.62500,	146.22500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+165,ED5ZAD Cid Petre,Digital,	439.17500,	431.57500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,38.4475,-0.7272,Yes
+166,ED5ZAI+ Denia,Digital,	438.40000,	430.80000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+167,ED5ZAF Albacete,Digital,	438.47500,	433.47500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+168,ED5ZAP Benicassi,Digital,	438.20000,	430.60000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+169,ED5ZAG BENIDORM,Digital,	438.27500,	430.67500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+170,ED6ZAD IBIZA,Digital,	438.25000,	430.65000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+171,ED6ZAA+ FELANITX,Digital,	430.65000,	438.25000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+172,ED6ZAB+ Randa -,Digital,	438.45000,	430.85000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+173,EA7JYO Almeria,Digital,	439.65000,	431.65000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+174,EA7JYO Almeria,Digital,	439.65000,	431.65000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+175,EA7JYO Almeria,Digital,	439.65000,	430.25000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+176,ED7ZAM Cadiz,Digital,	438.50000,	430.90000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+177,ED7ZAJ+ Gibralta,Digital,	438.60000,	431.00000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+178,ED7ZAC Malaga,Digital,	438.45000,	430.85000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,36.6068,-4.5954,Yes
+179,ED7YAU Cadiz,Digital,	439.35000,	431.75000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,37.1556,-3.5926,Yes
+180,ED7ZAE Granada,Digital,	438.30000,	430.70000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,0,0,Yes
+181,ED7YAF Los Reale,Digital,	438.87500,	431.27500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,36.4851,-5.208,Yes
+182,EA7URV Velez-Mal,Digital,	438.75000,	431.15000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,36.8171,-4.0736,Yes
+183,ED7ZAK Granada,Digital,	438.00000,	430.40000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,37.1556,-3.5926,Yes
+184,ED7ZAI+ Sevilla,Digital,	439.00000,	431.40000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+185,ED7ZAH+ ALMERIA,Digital,	438.42500,	430.82500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+186,ED7YAV+ CERRO CE,Digital,	438.95000,	431.35000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,0,0,No
+187,ED7ZAN TETICA DE,Digital,	438.27500,	430.67500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,37.2525,-2.4129,Yes
+188,ED7ZAD Sierra Mo,Digital,	438.90000,	431.30000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,37.947,-4.8095,Yes
+189,ED7ZAO Tarifa,Digital,	438.52500,	430.92500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,36.098,-5.5411,Yes
+190,ED7ZAF EL EJIDO-,Digital,	438.30000,	430.70000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,36.7755,-2.8123,Yes
+191,ED7YBB Jaen,Digital,	438.50000,	446.10000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+192,ED7ZAL Mairena d,Digital,	438.42500,	430.82500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,37.3477,-6.0496,Yes
+193,ED8YAL Telde,Digital,	438.46250,	430.86250,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,0,0,Yes
+194,ED8ZAI Los Reale,Digital,	438.30000,	430.70000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,28.3784,-16.6011,Yes
+195,ED8ZAH Montana d,Digital,	438.40000,	430.80000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,28.0524,-16.6948,Yes
+196,ED8ZAG Montana B,Digital,	438.42500,	430.82500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,28.311,-16.8233,Yes
+197,ED8ZAE Montana d,Digital,	438.45000,	430.85000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,28.3551,-16.4668,Yes
+198,ED8ZAF Montana d,Digital,	438.47500,	430.87500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,28.4394,-16.3548,Yes
+199,ED8ZAD Villa de,Digital,	438.52500,	430.92500,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,28.1649,-16.5003,Yes
+200,ED8ZAJ Cumbre Nu,Digital,	438.55000,	430.95000,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,4.2512,0.6736,Yes
+201,ED8ZAB Vecindari,Digital,	438.25000,	430.65000,,1,1,None,None,None,APRS+Text,APRS+Text,,,,Master,No,No,No,0,Off,No,No,None,27.9529,-15.513,Yes
+202,ED9YAB+ Ceuta,Digital,	438.67500,	431.07500,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,0,0,Yes
+203,MI DMO 432.50090,Digital,	432.50090,	432.50090,,1,2,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,None,0,0,No
