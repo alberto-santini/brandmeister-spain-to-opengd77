@@ -1,100 +1,88 @@
 Channel Number,Channel Name,Channel Type,Rx Frequency,Tx Frequency,Bandwidth (kHz),Colour Code,Timeslot,Contact,TG List,DMR ID,TS1_TA_Tx,TS2_TA_Tx ID,RX Tone,TX Tone,Squelch,Power,Rx Only,Zone Skip,All Skip,TOT,VOX,No Beep,No Eco,APRS,Latitude,Longitude,Use Location
-1,ED7ZAN La Mojonera (Almería) Bacares,Digital,430.675,438.275,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.25237,-2.41234,Yes
-2,ED5ZAD Elda (Alicante) Petrer,Digital,431.575,439.175,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.4475,-0.72722,Yes
-3,ED2ZAK San Sebastián (Gipuzkoa),Digital,430.675,438.275,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.3282,-1.9516,Yes
-4,ED1YBM Soria (Soria),Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.76149,-2.45824,Yes
-5,ED2ZAE Vitoria (Álava),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.79453,-2.73621,Yes
-6,ED1ZBC Posada (Asturias) Pico Los Resquilones,Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.39476,-4.82709,Yes
-7,ED4YAS Salvatierra de los Barros (Badajoz),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.87659,-6.69855,Yes
-8,ED1ZAS Añorbe (Asturias) Pico San Martin,Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.45875,-5.66961,Yes
-9,ED3ZAN Figueres (Girona),Digital,144.9875,145.5875,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.27058,2.95247,Yes
-10,ED8ZAF La Laguna (Tenerife) Birmagen,Digital,430.875,438.475,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.43941,-16.35485,Yes
-11,ED3ZAR Reus (Tarragona),Digital,430.85,438.45,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.19289,1.10618,Yes
-12,ED5ZAG Benidorm (Alicante),Digital,430.675,438.275,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.55899,-0.1019999999999999,Yes
-13,ED7ZAJ El Cuervo (Sevilla) Gibalbin,Digital,431.0,438.6,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.83656,-5.94772,Yes
-14,ED7ZAO Tarifa (Cádiz),Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.09803,-5.54112,Yes
-15,ED4YAP Cáceres (Cáceres),Digital,431.4,439.0,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,39.46746,-6.37864,Yes
-16,ED7ZAF El Ejido (Almería),Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.77551,-2.81236,Yes
-17,ED8ZAI Tenerife (Tenerife) La Corona,Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.37841,-16.60113,Yes
-18,ED4ZAA La Cabrera (Madrid),Digital,430.875,438.475,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.87916,-3.60028,Yes
-19,ED5ZAM Hondón de los Frailes (Alicante),Digital,430.75,438.35,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.27446,-0.88722,Yes
-20,ED9YAB Ceuta (Ceuta),Digital,431.075,438.675,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,35.9007,-5.36153,Yes
-21,ED1ZBH Candás (Asturias) Manzaneda,Digital,430.975,438.575,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.25867,-7.30134,Yes
-22,ED8ZAG Santiago del Teide (Tenerife) Bolico,Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.31107,-16.82339,Yes
-23,ED4ZAG Villaverde (Madrid),Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.3329,-3.7051,Yes
-24,ED4ZAG Villaverde (Madrid) Poligono,Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.3329,-3.7051,Yes
-25,ED1ZAX Vilagarcía de Arousa (Pontevedra) Xiabre,Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.63176,-8.69902,Yes
-26,ED1ZBA Hermosillo (Palencia),Digital,430.675,438.275,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.82883,-4.44733,Yes
-27,ED2ZAM Monzón (Huesca),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.91548,0.1884,Yes
-28,ED3YBC San Miquel d'Aro (Girona),Digital,431.425,439.025,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.8669,2.9760999999999997,Yes
-29,ED2YAV Bilbao (Bizkaia),Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.2535,-2.911,Yes
-30,ED2ZAG Arrieta (Bizkaia),Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.3697,-2.7628,Yes
-31,ED7ZAC Málaga (Málaga),Digital,430.85,438.45,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.60686,-4.59543,Yes
-32,ED2YAB Elexalde (Bizkaia) Untzueta,Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.13727,-2.90698,Yes
-33,ED7ZAL Sevilla (Sevilla),Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.34771,-6.04962,Yes
-34,ED7ZAD Córdoba (Córdoba),Digital,431.3,438.9,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.94705,-4.80959,Yes
-35,ED3ZAK Barcelona (Barcelona) Tibidabo,Digital,430.8125,438.4125,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.42319,2.11906,Yes
-36,ED2YAR Monreal (Pamplona),Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.69607,-1.53144,Yes
-37,ED2ZAJ Laguardia (Álava),Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.55328,-2.5844,Yes
-38,ED2YAK Loarre (Huesca),Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.34176,-0.61671,Yes
-39,ED1ZAK Cardeñadijo (Burgos),Digital,430.75,438.35,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.3151,-3.6601,Yes
-40,ED4ZAI Villalbilla (Madrid),Digital,430.675,438.275,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.4565,-3.4025,Yes
-41,ED5ZAL Albacete (Albacete) La Coronilla,Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.63052,-2.35946,Yes
-42,ED7YAF Estepona (Málaga),Digital,431.275,438.875,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.48446,-5.20827,Yes
-43,ED2ZAD Arrieta (Bizkaia),Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.3702,-2.76338,Yes
-44,ED2YAD Valmaseda (Bizkaia) La Garbea,Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.21594,-3.19552,Yes
-45,ED3YAU Vielha (Lleida),Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.692,0.974,Yes
-46,ED1ZBF Cangas de Onís (Asturias) Pico Següenco,Digital,430.875,438.475,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.31945,-5.11254,Yes
-47,ED8ZAE La Orotava (Tenerife) Ayosa,Digital,430.85,438.45,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.35513,-16.46689,Yes
-48,ED1YAL Zamora (Zamora),Digital,438.35,430.75,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.47494,-5.81499,Yes
-49,ED5ZAP Castelló de la Plana (Castelló),Digital,430.6,438.2,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.08532,0.0314,Yes
-50,ED3YAN Castelldefels (Barcelona) Garraf,Digital,430.95,430.95,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.24182,1.68821,Yes
-51,ED3YAN Barcelona (Barcelona) Eixample,Digital,433.575,433.575,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.37377,2.14113,Yes
-52,ED8ZAH Playa de las Américas (Tenerife) Montaña Guaza,Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.05247,-16.69488,Yes
-53,ED4ZAB Casas de Miravete (Cáceres),Digital,430.725,438.325,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,39.7139,-5.7471,Yes
-54,ED5ZAI Denia (Alicante),Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.80556,0.15028,Yes
-55,ED1ZAY Illas (Asturias) Pico Gorfoli,Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.49129,-5.94252,Yes
-56,ED1ZAH Ferrol (Coruña),Digital,430.85,438.45,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.48319,-8.20336,Yes
-57,ED2ZAL Loarre (Huesca),Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.34176,-0.61671,Yes
-58,ED1ZBI Pereiro de Aguiar (Ourense) Sabadelle,Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.35833,-7.82965,Yes
-59,ED7ZAH Almería (Almería),Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.865,-2.4472,Yes
-60,ED3YAP San Miquel d'Aro (Girona),Digital,430.9125,438.5125,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.0707,2.68649,Yes
-61,ED4ZAD Cuenca (Cuenca),Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.08627,-2.12071,Yes
-62,ED5ZAJ Alicante (Alicante),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.37201,-0.50517,Yes
-63,ED5ZAH Albacete (Albacete),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.9198,-1.71776,Yes
-64,ED1YBA Ávila (Ávila),Digital,430.6,438.2,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.47618,-4.80318,Yes
-65,ED7ZAI Sevilla (Sevilla),Digital,433.05,433.05,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.37099,-5.956,Yes
-66,ED2ZAF Bilbao (Bizkaia),Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.23538,-2.93045,Yes
-67,ED1ZAW León (León),Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.85296,-5.19411,Yes
-68,ED1YAF Cebreros (Ávila),Digital,430.75,438.35,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.46266,-4.46866,Yes
-69,ED1YBT Burgos (Burgos) Trigaza,Digital,430.85,438.45,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.2561,-3.2450900000000003,Yes
-70,ED3YAQ Sant Boi de Lluçanès (Barcelona),Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.93743,2.36779,Yes
-71,ED3ZAG Castelldefels (Barcelona) Garraf,Digital,430.6375,438.2375,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.2873,1.7003,Yes
-72,ED6ZAD Santa Eulària des Riu (Illes Balears),Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.957,1.407,Yes
-73,ED1ZAJ Trabazos (Zamora) San Mamed,Digital,430.75,438.35,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.21083,-7.4995,Yes
-74,ED5YAT Águilas (Murcia),Digital,145.025,145.625,,10,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.4271,-1.5467,Yes
-75,ED4ZAH Madrid (Madrid) Ciudad Universitaria,Digital,430.725,438.325,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.71423,-4.13811,Yes
-76,ED7YAU Sanlúcar de Barrameda (Cádiz),Digital,431.0,438.6,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.80192,-5.94267,Yes
-77,ED5ZAQ Higueruela (Albacete),Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.99063,-1.40269,Yes
-78,ED2ZAH La Muela (Zaragoza),Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.59222,-1.09841,Yes
-79,ED3ZAT Tortosa (Tarragona),Digital,430.6625,438.2625,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.85478,0.65093,Yes
-80,ED3YBD Molins de Rei (Barcelona),Digital,430.7625,438.3625,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.4184,1.9869,Yes
-81,ED3YAZ Susqueda (Girona) El Far,Digital,430.6875,438.2875,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.02116,2.53658,Yes
-82,ED3ZAQ Castellar del Vallès (Barcelona),Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.62927,2.10139,Yes
-83,ED7YBB Andújar (Jaén),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.08898,-3.99821,Yes
-84,ED5ZAB San Miguel de Salinas (Alicante) Alt del Pi,Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,39.69109,-0.3995999999999999,Yes
-85,ED8ZAJ Breña Baja (Tenerife) Cumbre Nueva,Digital,430.775,438.375,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.64695,-17.82512,Yes
-86,ED8ZAD Lomo de Arico (Tenerife) Villa De Arico,Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.16496,-16.5003,Yes
-87,ED3YAD Sabadell (Barcelona),Digital,431.375,438.975,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.55592,2.1026,Yes
-88,EA7URV Vélez-Málaga (Málaga),Digital,431.15,438.75,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.8171,-4.07366,Yes
-89,ED6ZAA Felanitx (Illes Balears) San Salvador,Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,39.45516,3.18532,Yes
-90,ED1ZAZ Arnuero (Cantabria) Playa de Isla,Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.50302,-3.5415,Yes
-91,ED6ZAB Algaida (Illes Balears) Santuario de cura,Digital,430.875,438.475,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,39.52648,2.92738,Yes
-92,ED1ZAB Salamanca (Salamanca),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.95058,-5.66852,Yes
-93,ED3ZAS Esparreguera (Barcelona),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.53412,1.87112,Yes
-94,ED5ZAF Albacete (Albacete),Digital,430.875,438.475,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.99868,-1.87553,Yes
-95,ED2ZAN La Seu d'Urgell (Lleida) Bellestar,Digital,430.75,438.35,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.12267,-0.35431,Yes
-96,ED1ZBG Lobios (Lugo),Digital,430.95,438.55,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.34957,-7.60997,Yes
-97,ED7ZAE Granada (Granada),Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.1556,-3.5926,Yes
-98,ED1ZAU Oviedo (Asturias) Monte Naranco,Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.38394,-5.87931,Yes
-99,ED3ZAU Tarragona (Tarragona),Digital,430.9125,438.5125,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.1275,1.2525,Yes
+1,ED5ZAI Denia (Alicante),Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.80556,0.15028,Yes
+2,ED1ZBJ León,Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.58065,-5.53436,Yes
+3,ED3YBC Juià (Girona) Girona - Gavarres,Digital,431.425,439.025,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.8669,2.9760999999999997,Yes
+4,ED2YAB Elexalde (Bizkaia) Untzueta,Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.13727,-2.90698,Yes
+5,ED5ZAJ Alicante,Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.37201,-0.50517,Yes
+6,ED7ZAN La Mojonera (Almería) Bacares,Digital,430.675,438.275,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.25237,-2.41234,Yes
+7,ED8ZAD Lomo de Arico (Tenerife) Villa De Arico,Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.16496,-16.5003,Yes
+8,ED1ZBH Manzaneda (Ourense) - In62Ig,Digital,430.975,438.575,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.25867,-7.30134,Yes
+9,ED3ZAU Tarragona,Digital,430.9125,438.5125,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.1275,1.2525,Yes
+10,ED1YAL Santa Eufemia del Barco (Zamora) Zamora,Digital,438.35,430.75,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.47494,-5.81499,Yes
+11,ED5ZAH Albacete,Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.9198,-1.71776,Yes
+12,ED5ZAB Segart (València) Serra - Alt Del Pi,Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,39.69109,-0.3995999999999999,Yes
+13,ED4ZAD Cuenca,Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.08627,-2.12071,Yes
+14,ED1ZAS Pola de Laviana (Asturias) Vega,Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.45875,-5.66961,Yes
+15,ED2ZAJ Laguardia (Álava),Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.55328,-2.5844,Yes
+16,ED7ZAD Córdoba,Digital,431.3,438.9,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.94705,-4.80959,Yes
+17,ED3ZAK Barcelona Tibidabo,Digital,430.8125,438.4125,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.42319,2.11906,Yes
+18,ED5ZAQ Higueruela (Albacete),Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.99063,-1.40269,Yes
+19,ED5ZAM Hondón de los Frailes (Alicante) Hondón De Los Frailes,Digital,430.75,438.35,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.27446,-0.88722,Yes
+20,ED7ZAJ El Cuervo (Sevilla) Gibalbin,Digital,431.0,438.6,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.83656,-5.94772,Yes
+21,ED2YAK Loarre (Huesca),Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.34176,-0.61671,Yes
+22,ED3YAD Sabadell (Barcelona),Digital,431.375,438.975,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.55592,2.1026,Yes
+23,ED4ZAI Villalbilla (Madrid),Digital,430.675,438.275,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.4565,-3.4025,Yes
+24,ED5ZAF Albacete,Digital,430.875,438.475,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.99868,-1.87553,Yes
+25,ED2ZAL Loarre (Huesca),Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.34176,-0.61671,Yes
+26,ED1ZAZ Arnuero (Cantabria) Playa de la Isla,Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.50302,-3.5415,Yes
+27,ED1YBM Fuentepinilla (Soria) Soria,Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.76149,-2.45824,Yes
+28,ED3ZAR Riudoms (Tarragona) Baix Camp Tarragona  Spain,Digital,430.85,438.45,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.19289,1.10618,Yes
+29,ED9YAB Ceuta,Digital,431.075,438.675,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,35.9007,-5.36153,Yes
+30,ED8ZAF La Laguna (Tenerife) Birmagen,Digital,430.875,438.475,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.43941,-16.35485,Yes
+31,EA7URV Canillas de Aceituno (Málaga) Axarquia,Digital,431.175,438.775,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.8171,-4.07366,Yes
+32,ED7ZAI Sevilla,Digital,433.05,433.05,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.37099,-5.956,Yes
+33,ED2ZAF Bilbao (Bizkaia),Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.23538,-2.93045,Yes
+34,ED7ZAC Málaga,Digital,430.85,438.45,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.60686,-4.59543,Yes
+35,ED2ZAN La Seu d'Urgell (Lleida) Bellestar,Digital,430.75,438.35,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.12267,-0.35431,Yes
+36,ED1YBA Ávila,Digital,430.6,438.2,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.47618,-4.80318,Yes
+37,ED1ZBC Posada (Asturias) Pico Los Resquilones,Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.39476,-4.82709,Yes
+38,ED3ZAQ Castellar del Vallès (Barcelona),Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.62927,2.10139,Yes
+39,ED2ZAH La Muela (Zaragoza),Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.59222,-1.09841,Yes
+40,ED1ZAR As Pontes de García Rodríguez (La Coruña) Puentes De García Rodríguez,Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.42265,-7.99571,Yes
+41,ED1ZAB Salamanca,Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.95058,-5.66852,Yes
+42,ED2ZAG Errigoiti (Bizkaia) Arrieta,Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.3697,-2.7628,Yes
+43,ED3ZAG Sitges (Barcelona) Garraf,Digital,430.6375,438.2375,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.2873,1.7003,Yes
+44,ED6ZAD Cami Vell de Sant Mateu (Balearic Islands) Ibiza Island,Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.957,1.407,Yes
+45,ED2YAV Bilbao (Bizkaia),Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.2535,-2.911,Yes
+46,ED3YAU Vielha (Lleida),Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.692,0.974,Yes
+47,ED5YAT Águilas (Murcia),Digital,145.025,145.625,,10,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.4271,-1.5467,Yes
+48,ED7ZAF El Ejido (Almería),Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.77551,-2.81236,Yes
+49,ED8ZAB Telde (Las Palmas) Il28Gc,Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,27.95299,-15.513,Yes
+50,ED1ZBF Amieva (Asturias) Cangas De Onís,Digital,430.875,438.475,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.31945,-5.11254,Yes
+51,ED7YAF Estepona (Málaga),Digital,431.275,438.875,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.48446,-5.20827,Yes
+52,ED1ZAK Cardeñadijo (Burgos),Digital,430.75,438.35,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.3151,-3.6601,Yes
+53,ED1ZAX Vilagarcía de Arousa (Pontevedra) Xiabre,Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.63176,-8.69902,Yes
+54,ED4YAS Agurain / Salvatierra (Araba / Álava) Salvatierra,Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.87659,-6.69855,Yes
+55,ED7ZAL Sevilla,Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,37.34771,-6.04962,Yes
+56,ED4ZAA La Cabrera (Madrid),Digital,430.875,438.475,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.87916,-3.60028,Yes
+57,ED7ZAH Almería,Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.865,-2.4472,Yes
+58,ED1ZAW León,Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.85296,-5.19411,Yes
+59,ED2ZAD Errigoiti (Bizkaia) Arrieta,Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.3702,-2.76338,Yes
+60,ED4YAP Cáceres,Digital,431.4,439.0,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,39.46746,-6.37864,Yes
+61,ED4ZAE Grado (Asturias) Monte Las Cruces,Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.15406,-4.74348,Yes
+62,ED3ZAS Esparreguera (Barcelona),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.55364,1.80051,Yes
+63,ED3YAP Sant Miquel de Campmajor (Girona) Rocacorba Girona,Digital,430.9125,438.5125,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.0707,2.68649,Yes
+64,ED1ZAY Illas (Asturias) Pico Gorfoli,Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.49129,-5.94252,Yes
+65,ED7YAU Sanlúcar de Barrameda (Cádiz),Digital,431.0,438.6,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.80192,-5.94267,Yes
+66,ED5ZAD Elda (Alicante) Petrer,Digital,431.575,439.175,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.4475,-0.72722,Yes
+67,ED7ZAO Tarifa (Cádiz),Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,36.09803,-5.54112,Yes
+68,ED1ZBK Belmonte (Cuenca),Digital,430.775,438.375,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,43.34166,-6.2355599999999995,Yes
+69,ED7YBB Andújar (Jaén),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.08898,-3.99821,Yes
+70,ED2ZAE Vitoria (Álava),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.79453,-2.73621,Yes
+71,ED3ZAN Figueres (Girona),Digital,144.9875,145.5875,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.27058,2.95247,Yes
+72,ED8ZAH Arona (Tenerife) Montaña Guaza,Digital,430.8,438.4,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.05247,-16.69488,Yes
+73,ED6ZAA Mallorca (Balearic Islands) San Salvador Mallorc,Digital,430.65,438.25,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,39.45516,3.18532,Yes
+74,ED1ZBB Palencia,Digital,430.925,438.525,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.97641,-4.55055,Yes
+75,ED2ZAA Zaragoza (Spain),Digital,430.6,438.2,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.63514,-0.89969,Yes
+76,ED3YAN Sitges (Barcelona) Garraf,Digital,430.95,430.95,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.24182,1.68821,Yes
+77,ED3YAN Barri Gòtic (Barcelona) Barcelona,Digital,433.575,433.575,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.37377,2.14113,Yes
+78,ED2YAR Albuñol (Granada) Moreal,Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,42.69607,-1.53144,Yes
+79,ED4ZAG Villaverde (Madrid),Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.3329,-3.7051,Yes
+80,ED4ZAG Villaverde (Madrid) Poligono,Digital,430.7,438.3,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.3329,-3.7051,Yes
+81,ED4ZAH Villarta de los Montes (Badajoz) Spain,Digital,430.725,438.325,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.71423,-4.13811,Yes
+82,ED8ZAG Santiago del Teide (Tenerife) Bolico,Digital,430.825,438.425,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,28.31107,-16.82339,Yes
+83,ED1YAF Cebreros (Ávila),Digital,430.75,438.35,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.46266,-4.46866,Yes
+84,ED5ZAG Benidorm (Alicante),Digital,430.675,438.275,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.55899,-0.1019999999999999,Yes
+85,ED4ZAF Coslada (Madrid),Digital,430.9,438.5,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,40.41813,-3.55344,Yes
+86,ED5ZAL Trespaderne (Burgos) La Coronilla,Digital,430.625,438.225,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,38.63052,-2.35946,Yes
+87,ED3YBD Molins de Rei (Barcelona),Digital,431.75,439.35,,1,1,None,None,None,Off,Off,,,,Master,No,No,No,180,Off,No,No,,41.4183,1.9869,Yes

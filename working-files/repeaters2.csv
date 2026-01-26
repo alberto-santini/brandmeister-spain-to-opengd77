@@ -1,100 +1,88 @@
 agl,callsign,city,colorcode,lat,lng,name,pep,region,rx,tx,website,city_fixed,province,name_fixed
-3.0,ED7ZAN,Bacares,1,37.25237,-2.41234,BACARES (ALMERIA) ED7ZAN,20,Andalusia,430.6750,438.2750,https://sites.google.com/site/radioclubajoalmanzora/,La Mojonera,Almería,Bacares
-15.0,ED5ZAD,Petrer,1,38.4475,-0.72722,Petrer ED5ZAD,15,Valencia,431.5750,439.1750,www.ea5rci.com,Elda,Provincia de Alicante,Petrer
-20.0,ED2ZAK,Donosti - Pico Zaria,1,43.3282,-1.9516,Donosti - R.C. ZARIA ED2ZAK,10,Basque Country,430.6750,438.2750,http://www.mw0mwz.co.uk/pi-star/,Donostia / San Sebastián,Gipuzkoa,Donosti - Pico Zaria
-20.0,ED1YBM,Soria,1,41.76149,-2.45824,Soria ED1YBM,10,Castille and León,430.6250,438.2250,http://www.mw0mwz.co.uk/pi-star/,Soria,Provincia de Soria,
-15.0,ED2ZAE,Gasteiz,1,42.79453,-2.73621,Gasteiz ED2ZAE,20,Basque Country,430.9000,438.5000,www.ea2rcf.org,Gasteiz / Vitoria,Araba / Álava,Gasteiz
-15.0,ED1ZBC,Pico Los Resquilones,1,43.39476,-4.82709,Pico Los Resquilones ED1ZBC,15,Asturias,430.9250,438.5250,www.raenac.net,Posada,Province of Asturias,Pico Los Resquilones
-0.0,ED4YAS,Salvatierra,1,38.87659,-6.69855,Salvatierra ED4YAS,1,Extremadura,430.9000,438.5000,www.google.co.uk,Salvatierra,,
-10.0,ED1ZAS,Pico San Martin,1,43.45875,-5.66961,Pico San Martin ED1ZAS,15,Asturias,430.6250,438.2250,www.raenac.net,Añorbe,Provincia de Navarra,Pico San Martin
-118.0,ED3ZAN,Figueres,1,42.27058,2.95247,Figueres ED3ZAN,20,Catalonia,144.9875,145.5875,,Figueres,Província de Girona,
-20.0,ED8ZAF,Birmagen,1,28.43941,-16.35485,Birmagen ED8ZAF,25,Canary Islands,430.8750,438.4750,www.urecttenerife.es,La Laguna,Provincia de Santa Cruz de Tenerife,Birmagen
-15.0,ED3ZAR,BAIX CAMP TARRAGONA  SPAIN,1,41.19289,1.10618,BAIX CAMP TARRAGONA  SPAIN ED3ZAR,10,Catalonia,430.8500,438.4500,,Reus,Província de Tarragona,Baix Camp Tarragona  Spain
-15.0,ED5ZAG,BENIDORM,1,38.55899,-0.1019999999999999,BENIDORM ED5ZAG,10,Valencia,430.6750,438.2750,emergencias.ure.es,Benidorm,Provincia de Alicante,
-475.0,ED7ZAJ,GIBALBIN,1,36.83656,-5.94772,GIBALBIN ED7ZAJ,25,Andalusia,431.0000,438.6000,ea7urfvocaliant.blogsport.com,El Cuervo,Provincia de Sevilla,Gibalbin
-6.0,ED7ZAO,Tarifa,1,36.09803,-5.54112,IM76FC (Tarifa) ED7ZAO,25,Andalusia,430.9250,438.5250,,Tarifa,Provincia de Cádiz,
-400.0,ED4YAP,CÁCERES,1,39.46746,-6.37864,CÁCERES ED4YAP,10,Extremadura,431.4000,439.0000,https://www.qrz.com/db/ea4grr,Cáceres,Provincia de Cáceres,
-145.0,ED7ZAF,El Ejido,1,36.77551,-2.81236,El Ejido ED7ZAF,5,Andalusia,430.7000,438.3000,,El Ejido,Almería,El Ejido
-30.0,ED8ZAI,La Corona,1,28.37841,-16.60113,La Corona ED8ZAI,20,Canary Islands,430.7000,438.3000,www.urvoea8.com,Sant Quirze Safaja,Província de Barcelona,La Corona
-10.0,ED4ZAA,La Cabrera,1,40.87916,-3.60028,La Cabrera ED4ZAA,10,Madrid,430.8750,438.4750,https://ea4ura.es/,La Cabrera,Provincia de Madrid,La Cabrera
-9.0,ED5ZAM,IM98NG,1,38.27446,-0.88722,IM98NG ED5ZAM,12,Valencia,430.7500,438.3500,,IM98NG,,
-120.0,ED9YAB,Ceuta,1,35.9007,-5.36153,Ceuta ED9YAB,13,Ceuta,431.0750,438.6750,https://www.qrz.com/db/ED9YAB,Ceuta,,
-0.0,ED1ZBH,Manzaneda - IN62IG,1,42.25867,-7.30134,Manzaneda - IN62IG ED1ZBH,20,Galicia,430.9750,438.5750,https://www.qrz.com/db/ed1zbh,Candás,Province of Asturias,Manzaneda - In62Ig
-20.0,ED8ZAG,Bolico,1,28.31107,-16.82339,Bolico ED8ZAG,25,Canary Islands,430.8250,438.4250,www.urecttenerife.es,Santiago del Teide,Provincia de Santa Cruz de Tenerife,Bolico
-16.0,ED4ZAG,Villaverde,1,40.3329,-3.7051,Villaverde ED4ZAG,10,Madrid,430.7000,438.3000,https://ea4ura.es/,Villaverde,Provincia de Madrid,
-16.0,ED4ZAG,Poligono Villaverde,1,40.3329,-3.7051,Poligono Villaverde ED4ZAG,10,Madrid,430.7000,438.3000,http://ea4ura.radio/,Villaverde,Provincia de Madrid,Poligono
-26.0,ED1ZAX,Vilagarcia de Arousa - Xiabre,1,42.63176,-8.69902,Xiabre- Vilagarcia de Arousa ED1ZAX,20,Galicia,430.9250,438.5250,www.radioclubfene.net,Vilagarcía de Arousa,Provincia de Pontevedra,Vilagarcia De Arousa - Xiabre
-30.0,ED1ZBA,Palencia-Norte,1,42.82883,-4.44733,Palencia-Norte ED1ZBA,15,Castille and León,430.6750,438.2750,www.aprpalencia.es,Hermosillo,,Palencia-Norte
-6.0,ED2ZAM,Monzón,1,41.91548,0.1884,Monzón (Huesca) ED2ZAM,10,Aragon,430.9000,438.5000,https://grcincamedio.wordpress.com/,Monzón,Provincia de Huesca,
-20.0,ED3YBC,Gavarres-Girona-JN11,1,41.8669,2.9760999999999997,Gavarres-Girona-JN11 ED3YBC,10,Catalonia,431.4250,439.0250,digital.radioaficionats.cat,Girona,Província de Girona,Gavarres-Girona-Jn11
-130.0,ED2YAV,Bilbao,1,43.2535,-2.911,Bilbao ED2YAV,5,Basque Country,430.8000,438.4000,mmdvmrepeater.ddns.net:88,Bilbao,Bizkaia,
-15.0,ED2ZAG,Arrieta,1,43.3697,-2.7628,Arrieta ED2ZAG,10,Basque Country,430.6500,438.2500,https://radio.xreflector.es,Punta de Mujeres,Provincia de Las Palmas,Arrieta
-0.0,ED7ZAC,MALAGA,1,36.60686,-4.59543,MALAGA ED7ZAC,10,Andalusia,430.8500,438.4500,https://www.ea7urm.org,Málaga,Provincia de Málaga,Malaga
-0.0,ED2YAB,Untzueta,1,43.13727,-2.90698,Untzueta ED2YAB,25,Basque Country,430.7000,438.3000,http://www.mw0mwz.co.uk/pi-star/,Elexalde,Bizkaia,Untzueta
-20.0,ED7ZAL,IM77AJ,1,37.34771,-6.04962,IM77AJ ED7ZAL,10,Andalusia,430.8250,438.4250,http://www.ea7urs.es/,IM77AJ,,
-15.0,ED7ZAD,Cordoba,1,37.94705,-4.80959,Cordoba ED7ZAD,20,Andalusia,431.3000,438.9000,http://ea7urc.org,Córdoba,Province of Córdoba,Cordoba
-32.0,ED3ZAK,Barcelona - Tibidabo,1,41.42319,2.11906,Tibidabo - Barcelona ED3ZAK,10,Catalonia,430.8125,438.4125,ea3mm.ure.es,Sant Genís dels Agudells,Província de Barcelona,Barcelona - Tibidabo
-37.0,ED2YAR,Moreal,1,42.69607,-1.53144,MOREAL-NAVARRA ED2YAR,25,Navarre,430.7000,438.3000,Higa de monreal,Düngenheim,,Moreal
-3.0,ED2ZAJ,Laguardia,1,42.55328,-2.5844,Laguardia-Biazteri (Araba) ED2ZAJ,10,Basque Country,430.9250,438.5250,,Laguardia,Araba / Álava,
-12.0,ED2YAK,Loarre,1,42.34176,-0.61671,LOARRE (HUESCA) ED2YAK,8,Aragon,430.6500,438.2500,http://www.qrz.com/db/EA2RKO,Loarre,Provincia de Huesca,
-30.0,ED1ZAK,Burgos - Cortes,1,42.3151,-3.6601,Cortes (Burgos) ED1ZAK,15,Castille and León,430.7500,438.3500,www.google.co.uk,Cardeñadijo,Provincia de Burgos,Burgos - Cortes
-0.0,ED4ZAI,Villalbilla,1,40.4565,-3.4025,Villalbilla ED4ZAI,1,Madrid,430.6750,438.2750,https://www.qrz.com/db/ed4zai,Villalbilla,Provincia de Madrid,
-5.0,ED5ZAL,La Coronilla,1,38.63052,-2.35946,La Coronilla ED5ZAL,15,Castille-La Mancha,430.6250,438.2250,https://radioclubalbacete.blog,Chui,Chuy,La Coronilla
-25.0,ED7YAF,Estepona,1,36.48446,-5.20827,Estepona ED7YAF,25,Andalusia,431.2750,438.8750,,Estepona,Provincia de Málaga,
-15.0,ED2ZAD,Arrieta,1,43.3702,-2.76338,Arrieta - Bizkaia ED2ZAD,20,Basque Country,430.6250,438.2250,,Punta de Mujeres,Provincia de Las Palmas,Arrieta
-40.0,ED2YAD,La Garbea Zalla Bizk,1,43.21594,-3.19552,La Garbea Zalla Bizk ED2YAD,15,Basque Country,430.8250,438.4250,https://www.qrz.com/db/ED2YAD,Balmaseda,Bizkaia,La Garbea Zalla Bizk
-12.0,ED3YAU,Salardu,1,42.692,0.974,Salardu ED3YAU,10,Catalonia,430.6250,438.2250,www.urcat.cat,Vielha,Província de Lleida,Salardu
-25.0,ED1ZBF,Pico Següenco,1,43.31945,-5.11254,Pico Següenco ED1ZBF,15,Asturias,430.8750,438.4750,www.raenac.net,Cangas de Onís,Province of Asturias,Pico Següenco
-20.0,ED8ZAE,Ayosa,1,28.35513,-16.46689,Ayosa ED8ZAE,12,Canary Islands,430.8500,438.4500,www.urecttenerife.es,Akonolinga,,Ayosa
-0.0,ED1YAL,ZAMORA,1,41.47494,-5.81499,ZAMORA ED1YAL,1,Castille and León,438.3500,430.7500,http://www.qrz.com,Zamora,Provincia de Zamora,
-,ED5ZAP,Castellon,1,40.08532,0.0314,Castellon ED5ZAP,20,Valencia,430.6000,438.2000,http://www.ea5rkd.es/,Castelló de la Plana,Província de Castelló,Castellon
-10.0,ED3YAN,Garraf,1,41.24182,1.68821,Garraf - JN01uf28 ED3YAN,10,Catalonia,430.9500,430.9500,www.urcat.cat,Castelldefels,Província de Barcelona,Garraf
-0.0,ED3YAN,Barcelona JN11BI79,1,41.37377,2.14113,Barcelona JN11BI79 ED3YAN,1,Catalonia,433.5750,433.5750,ea3mm.org,Eixample,Província de Barcelona,Barcelona Jn11Bi79
-20.0,ED8ZAH,Montaña Guaza,1,28.05247,-16.69488,Montaña Guaza ED8ZAH,25,Canary Islands,430.8000,438.4000,www.urecttenerife.es,Playa de las Américas,Provincia de Santa Cruz de Tenerife,Montaña Guaza
-20.0,ED4ZAB,Casas de Miravete,1,39.7139,-5.7471,Casas de Miravete ED4ZAB,25,Extremadura,430.7250,438.3250,https://ea4ura.es/,Casas de Miravete,Provincia de Cáceres,Casas De Miravete
-225.0,ED5ZAI,DENIA JM08BT,1,38.80556,0.15028,DENIA JM08BT ED5ZAI,12,Valencia,430.8000,438.4000,http://www.radioclubmontgo.com,Denia,Provincia de Alicante,Jm08Bt
-40.0,ED1ZAY,Pico Gorfoli,1,43.49129,-5.94252,Pico Gorfoli ED1ZAY,15,Asturias,430.7000,438.3000,www.raenac.net,Illas,Province of Asturias,Pico Gorfoli
-50.0,ED1ZAH,Ferrol,1,43.48319,-8.20336,Ferrol ED1ZAH,10,Galicia,430.8500,438.4500,,Ferrol,Provincia da Coruña,
-12.0,ED2ZAL,Loarre,1,42.34176,-0.61671,LOARRE (HUESCA) ED2ZAL,10,Aragon,430.6500,438.2500,www.qrz.com/db/EA2RKO,Loarre,Provincia de Huesca,
-400.0,ED1ZBI,Pereiro de Aguiar - Sabadelle,1,42.35833,-7.82965,Sabadelle - Ourense ED1ZBI,20,Galicia,430.9000,438.5000,www.qrz.com/data/ed1zbi,Pereiro de Aguiar,Provincia de Ourense,Pereiro De Aguiar - Sabadelle
-12.0,ED7ZAH,ALMERIA IM86su,1,36.865,-2.4472,ALMERIA IM86su ED7ZAH,10,Andalusia,430.8250,438.4250,,Almería,,Almeria Im86Su
-22.0,ED3YAP,ROCACORBA GIRONA,1,42.0707,2.68649,ROCACORBA GIRONA ED3YAP,14,Catalonia,430.9125,438.5125,http://www.qrz.com/db/ED3YAP,Girona,Província de Girona,Rocacorba
-20.0,ED4ZAD,Cuenca,1,40.08627,-2.12071,Cuenca ED4ZAD,10,Castille-La Mancha,430.8250,438.4250,,Cuenca,,
-108.0,ED5ZAJ,Alicante,1,38.37201,-0.50517,Alicante ED5ZAJ,10,Valencia,430.9000,438.5000,www.acracb.org,Alicante,Provincia de Alicante,
-15.0,ED5ZAH,Albacete,1,38.9198,-1.71776,Albacete ED5ZAH,20,Castille-La Mancha,430.9000,438.5000,www.radiocluberrante.es,Albacete,Provincia de Albacete,
-15.0,ED1YBA,AVILA,1,40.47618,-4.80318,AVILA ED1YBA,10,Castille and León,430.6000,438.2000,,Ávila,Provincia de Ávila,Avila
-0.0,ED7ZAI,IM77AJ,1,37.37099,-5.956,IM77AJ ED7ZAI,1,Andalusia,433.0500,433.0500,http://www.ea7urs.es/,IM77AJ,,
-27.0,ED2ZAF,Bilbao,1,43.23538,-2.93045,Bilbao ED2ZAF,15,Basque Country,430.9250,438.5250,http://www.radioaficionadosbizkaia.com/repetidores-fonia-y-aprs/dmr-ed2zaf-arnotegi-bilbao/,Bilbao,Bizkaia,
-8.0,ED1ZAW,LEON,1,42.85296,-5.19411,LEON ED1ZAW,25,Castille and León,430.8000,438.4000,www.ea1url.es,León,Provincia de León,Leon
-12.0,ED1YAF,Cebreros,1,40.46266,-4.46866,Cebreros ED1YAF,5,Castille and León,430.7500,438.3500,http://www.iberradio.es,Cebreros,Provincia de Ávila,
-18.0,ED1YBT,Burgos - Trigaza,1,42.2561,-3.2450900000000003,Burgos  (Trigaza 2034 Mts) ED1YBT,25,Castille and León,430.8500,438.4500,http://google.es,Burgos,Provincia de Burgos,- Trigaza
-850.0,ED3YAQ,Osona - Els Munts,1,41.93743,2.36779,Els Munts-Osona-JN11 ED3YAQ,10,Catalonia,430.6500,438.2500,radioaficionats.cat,Sant Boi de Lluçanès,Província de Barcelona,Osona - Els Munts
-20.0,ED3ZAG,Garraf,1,41.2873,1.7003,Garraf ED3ZAG,10,Catalonia,430.6375,438.2375,www.radioaficionats.com,Castelldefels,Província de Barcelona,Garraf
-100.0,ED6ZAD,Ibiza Island,1,38.957,1.407,Ibiza Island ED6ZAD,15,Balearic Islands,430.6500,438.2500,http://www.urib.net,Santa Eulària des Riu,Illes Balears,Ibiza Island
-5.0,ED1ZAJ,San Mamed,1,42.21083,-7.4995,San Mamed ED1ZAJ,10,Galicia,430.7500,438.3500,https://www.radiomakers.net,Trabazos,Provincia de Zamora,San Mamed
-0.0,ED5YAT,Aguilas,10,37.4271,-1.5467,Aguilas ED5YAT,10,Murcia,145.0250,145.6250,https://www.qrz.com/db/ED5YAT,Águilas,Murcia,Aguilas
-9.0,ED4ZAH,Spain,1,40.71423,-4.13811,Spain ED4ZAH,1,Madrid,430.7250,438.3250,www.google.es,Ciudad Universitaria,Provincia de Madrid,Spain
-0.0,ED7YAU,Sanlucar Bda,1,36.80192,-5.94267,Sanlucar Bda ED7YAU,1,Andalusia,431.0000,438.6000,ea7dyyhblink.duckdns.net:8080,Sanlúcar de Barrameda,Provincia de Cádiz,Sanlucar Bda
-999.0,ED5ZAQ,Higueruela,1,38.99063,-1.40269,Higueruela ED5ZAQ,15,Castille-La Mancha,430.8000,438.4000,https://radioclubalbacete.blog,Higueruela,Provincia de Albacete,
-50.0,ED2ZAH,La Muela,1,41.59222,-1.09841,La Muela ED2ZAH,20,Aragon,430.8000,438.4000,,La Muela,Provincia de Zaragoza,La Muela
-25.0,ED3ZAT,Tortosa,1,40.85478,0.65093,Tortosa ED3ZAT,25,Catalonia,430.6625,438.2625,,Tortosa,Província de Tarragona,
-0.0,ED3YBD,Molins de Rei,1,41.4184,1.9869,Molins de Rei - JN01 ED3YBD,10,Catalonia,430.7625,438.3625,http://www.urcat.cat,Molins de Rei,Província de Barcelona,Molins De Rei
-12.0,ED3YAZ,Susqueda - El Far,1,42.02116,2.53658,El Far-Girona-JN12GA ED3YAZ,10,Catalonia,430.6875,438.2875,www.urcat.cat,les Planes d'Hostoles,Província de Girona,Susqueda - El Far
-45.0,ED3ZAQ,Castellar del Valles,1,41.62927,2.10139,Castellar del Valles (Barcelona) ED3ZAQ,10,Catalonia,430.9250,438.5250,www.ea3abn.com,Castellar del Vallès,Província de Barcelona,Castellar Del Valles
-576.0,ED7YBB,ANDUJAR  JAEN,1,38.08898,-3.99821,ANDUJAR  JAEN ED7YBB,1,Andalusia,430.9000,438.5000,https://www.qrz.com/db/ED7YBB,Andújar,Provincia de Jaén,Andujar  Jaen
-18.0,ED5ZAB,Serra - Alt del Pi,1,39.69109,-0.3995999999999999,Alt del Pi-Valencia ED5ZAB,15,Valencia,430.8250,438.4250,http://www.urevalencia.es,San Miguel de Salinas,Provincia de Alicante,Serra - Alt Del Pi
-0.0,ED8ZAJ,Cumbre Nueva,1,28.64695,-17.82512,Cumbre Nueva ED8ZAJ,1,Canary Islands,430.7750,438.3750,http://www.urecttenerife.es,Breña Baja,Provincia de Santa Cruz de Tenerife,Cumbre Nueva
-10.0,ED8ZAD,Villa de Arico,1,28.16496,-16.5003,Villa de Arico ED8ZAD,10,Canary Islands,430.9250,438.5250,www.urecttenerife.es,Lomo de Arico,Provincia de Santa Cruz de Tenerife,Villa De Arico
-35.0,ED3YAD,SABADELL,1,41.55592,2.1026,SABADELL ED3YAD,10,Catalonia,431.3750,438.9750,WWW.EA3RKS.COM,Sabadell,Província de Barcelona,
-0.0,EA7URV,AXARQUIA,1,36.8171,-4.07366,AXARQUIA EA7URV,1,Andalusia,431.1500,438.7500,http://urax-axarquia.blogspot,Vélez-Málaga,Provincia de Málaga,Axarquia
-500.0,ED6ZAA,San Salvador Mallorc,1,39.45516,3.18532,San Salvador Mallorc ED6ZAA,15,Balearic Islands,430.6500,438.2500,http://www.mw0mwz.co.uk/pi-star/,San Salvador,,San Salvador Mallorc
-15.0,ED1ZAZ,Playa Isla,1,43.50302,-3.5415,Playa Isla ED1ZAZ,15,Cantabria,430.8250,438.4250,,Colunga,Province of Asturias,Playa Isla
-530.0,ED6ZAB,Algaida - Santuario de Cura,1,39.52648,2.92738,Cura - Randa ED6ZAB,15,Balearic Islands,430.8750,438.4750,http://www.urp.ctcaib.es,Algaida,Illes Balears,- Santuario De Cura
-15.0,ED1ZAB,Salamanca,1,40.95058,-5.66852,Salamanca ED1ZAB,12,Castille and León,430.9000,438.5000,,Salamanca,Provincia de Salamanca,
-15.0,ED3ZAS,Esparreguera JN01WM,1,41.53412,1.87112,Esparreguera JN01WM ED3ZAS,10,Catalonia,430.9000,438.5000,www.ea3spain.es,Esparreguera,Província de Barcelona,Jn01Wm
-4.0,ED5ZAF,Albacete,1,38.99868,-1.87553,Albacete ED5ZAF,15,Castille-La Mancha,430.8750,438.4750,ure-radioclub albacete,Albacete,Provincia de Albacete,
-4.0,ED2ZAN,Bellestar,1,42.12267,-0.35431,Bellestar ED2ZAN,10,Aragon,430.7500,438.3500,https://ea2rko.blogspot.com,La Seu d'Urgell,Província de Lleida,Bellestar
-600.0,ED1ZBG,Parada Sil MEDA IN62,1,42.34957,-7.60997,Parada Sil MEDA IN62 ED1ZBG,20,Galicia,430.9500,438.5500,http://www.ea1uro.com,Lobios,Provincia de Lugo,Parada Sil Meda In62
-0.0,ED7ZAE,Granada,1,37.1556,-3.5926,Granada ED7ZAE,5,Andalusia,430.7000,438.3000,https://www.qrz.com/DB/ed7zae,Granada,Provincia de Granada,
-25.0,ED1ZAU,Monte Naranco,1,43.38394,-5.87931,Monte Naranco ED1ZAU,15,Asturias,430.9000,438.5000,https://ureoviedo.es,Oviedo,Province of Asturias,Monte Naranco
-80.0,ED3ZAU,Tarragona,1,41.1275,1.2525,Tarragona ED3ZAU,10,Catalonia,430.9125,438.5125,http://ea3rcy.org,Tarragona,Província de Tarragona,
+225,ED5ZAI,Denia,1,38.80556,0.15028,DENIA JM08BT ED5ZAI,12,Valencia,430.8000,438.4000,http://www.radioclubmontgo.com,Denia,Provincia de Alicante,
+21,ED1ZBJ,León,1,42.58065,-5.53436,LEON ED1ZBJ,4,Castille and León,430.6250,438.2250,www.ea1url.es,León,Provincia de León,
+20,ED3YBC,Girona - Gavarres,1,41.8669,2.9760999999999997,Gavarres-Girona-JN11 ED3YBC,10,Catalonia,431.4250,439.0250,digital.radioaficionats.cat,Juià,Província de Girona,Girona - Gavarres
+0,ED2YAB,Untzueta,1,43.13727,-2.90698,Untzueta ED2YAB,25,Basque Country,430.7000,438.3000,http://www.mw0mwz.co.uk/pi-star/,Elexalde,Bizkaia,Untzueta
+108,ED5ZAJ,Alicante,1,38.37201,-0.50517,Alicante ED5ZAJ,10,Valencia,430.9000,438.5000,www.acracb.org,Alicante,Provincia de Alicante,
+3,ED7ZAN,Bacares,1,37.25237,-2.41234,BACARES (ALMERIA) ED7ZAN,20,Andalusia,430.6750,438.2750,https://sites.google.com/site/radioclubajoalmanzora/,La Mojonera,Almería,Bacares
+10,ED8ZAD,Villa de Arico,1,28.16496,-16.5003,Villa de Arico ED8ZAD,10,Canary Islands,430.9250,438.5250,www.urecttenerife.es,Lomo de Arico,Provincia de Santa Cruz de Tenerife,Villa De Arico
+0,ED1ZBH,Manzaneda - IN62IG,1,42.25867,-7.30134,Manzaneda - IN62IG ED1ZBH,20,Galicia,430.9750,438.5750,https://www.qrz.com/db/ed1zbh,Manzaneda,Provincia de Ourense,- In62Ig
+80,ED3ZAU,Tarragona,1,41.1275,1.2525,Tarragona ED3ZAU,10,Catalonia,430.9125,438.5125,http://ea3rcy.org,Tarragona,Província de Tarragona,
+0,ED1YAL,ZAMORA,1,41.47494,-5.81499,ZAMORA ED1YAL,1,Castille and León,438.3500,430.7500,http://www.qrz.com,Santa Eufemia del Barco,Provincia de Zamora,Zamora
+15,ED5ZAH,Albacete,1,38.9198,-1.71776,Albacete ED5ZAH,20,Castille-La Mancha,430.9000,438.5000,www.radiocluberrante.es,Albacete,Provincia de Albacete,
+18,ED5ZAB,Serra - Alt del Pi,1,39.69109,-0.3995999999999999,Alt del Pi-Valencia ED5ZAB,15,Valencia,430.8250,438.4250,http://www.urevalencia.es,Segart,Província de València,Serra - Alt Del Pi
+20,ED4ZAD,Cuenca,1,40.08627,-2.12071,Cuenca ED4ZAD,10,Castille-La Mancha,430.8250,438.4250,,Cuenca,Provincia de Cuenca,
+10,ED1ZAS,Vega,1,43.45875,-5.66961,Pico San Martin ED1ZAS,15,Asturias,430.6250,438.2250,www.raenac.net,Pola de Laviana,Province of Asturias,Vega
+3,ED2ZAJ,Laguardia,1,42.55328,-2.5844,Laguardia-Biazteri (Araba) ED2ZAJ,10,Basque Country,430.9250,438.5250,,Laguardia,Araba / Álava,
+15,ED7ZAD,Cordoba,1,37.94705,-4.80959,Cordoba ED7ZAD,20,Andalusia,431.3000,438.9000,http://ea7urc.org,Córdoba,Province of Córdoba,Cordoba
+32,ED3ZAK,Barcelona - Tibidabo,1,41.42319,2.11906,Tibidabo - Barcelona ED3ZAK,10,Catalonia,430.8125,438.4125,ea3mm.ure.es,Sant Genís dels Agudells,Província de Barcelona,Barcelona - Tibidabo
+999,ED5ZAQ,Higueruela,1,38.99063,-1.40269,Higueruela ED5ZAQ,15,Castille-La Mancha,430.8000,438.4000,https://radioclubalbacete.blog,Higueruela,Provincia de Albacete,
+9,ED5ZAM,Hondón de los Frailes,1,38.27446,-0.88722,IM98NG ED5ZAM,12,Valencia,430.7500,438.3500,,Hondón de los Frailes,Provincia de Alicante,Hondón De Los Frailes
+475,ED7ZAJ,GIBALBIN,1,36.83656,-5.94772,GIBALBIN ED7ZAJ,25,Andalusia,431.0000,438.6000,ea7urfvocaliant.blogsport.com,El Cuervo,Provincia de Sevilla,Gibalbin
+12,ED2YAK,Loarre,1,42.34176,-0.61671,LOARRE (HUESCA) ED2YAK,8,Aragon,430.6500,438.2500,http://www.qrz.com/db/EA2RKO,Loarre,Provincia de Huesca,
+35,ED3YAD,SABADELL,1,41.55592,2.1026,SABADELL ED3YAD,10,Catalonia,431.3750,438.9750,WWW.EA3RKS.COM,Sabadell,Província de Barcelona,
+0,ED4ZAI,Villalbilla,1,40.4565,-3.4025,Villalbilla ED4ZAI,1,Madrid,430.6750,438.2750,https://www.qrz.com/db/ed4zai,Villalbilla,Provincia de Madrid,
+4,ED5ZAF,Albacete,1,38.99868,-1.87553,Albacete ED5ZAF,15,Castille-La Mancha,430.8750,438.4750,ure-radioclub albacete,Albacete,Provincia de Albacete,
+12,ED2ZAL,Loarre,1,42.34176,-0.61671,LOARRE (HUESCA) ED2ZAL,10,Aragon,430.6500,438.2500,www.qrz.com/db/EA2RKO,Loarre,Provincia de Huesca,
+15,ED1ZAZ,Arnuero,1,43.50302,-3.5415,Playa Isla ED1ZAZ,15,Cantabria,430.8250,438.4250,,Arnuero,Provincia de Cantabria,
+20,ED1YBM,Soria,1,41.76149,-2.45824,Soria ED1YBM,10,Castille and León,430.6250,438.2250,http://www.mw0mwz.co.uk/pi-star/,Fuentepinilla,Provincia de Soria,Soria
+15,ED3ZAR,BAIX CAMP TARRAGONA  SPAIN,1,41.19289,1.10618,BAIX CAMP TARRAGONA  SPAIN ED3ZAR,10,Catalonia,430.8500,438.4500,,Riudoms,Província de Tarragona,Baix Camp Tarragona  Spain
+120,ED9YAB,Ceuta,1,35.9007,-5.36153,Ceuta ED9YAB,13,Ceuta,431.0750,438.6750,https://www.qrz.com/db/ED9YAB,Ceuta,,
+20,ED8ZAF,Birmagen,1,28.43941,-16.35485,Birmagen ED8ZAF,25,Canary Islands,430.8750,438.4750,www.urecttenerife.es,La Laguna,Provincia de Santa Cruz de Tenerife,Birmagen
+0,EA7URV,AXARQUIA,1,36.8171,-4.07366,AXARQUIA EA7URV,1,Andalusia,431.1750,438.7750,http://urax-axarquia.blogspot,Canillas de Aceituno,Provincia de Málaga,Axarquia
+0,ED7ZAI,Sevilla,1,37.37099,-5.956,IM77AJ ED7ZAI,1,Andalusia,433.0500,433.0500,http://www.ea7urs.es/,Sevilla,Provincia de Sevilla,
+27,ED2ZAF,Bilbao,1,43.23538,-2.93045,Bilbao ED2ZAF,15,Basque Country,430.9250,438.5250,http://www.radioaficionadosbizkaia.com/repetidores-fonia-y-aprs/dmr-ed2zaf-arnotegi-bilbao/,Bilbao,Bizkaia,
+0,ED7ZAC,MALAGA,1,36.60686,-4.59543,MALAGA ED7ZAC,10,Andalusia,430.8500,438.4500,https://www.ea7urm.org,Málaga,Provincia de Málaga,Malaga
+4,ED2ZAN,Bellestar,1,42.12267,-0.35431,Bellestar ED2ZAN,10,Aragon,430.7500,438.3500,https://ea2rko.blogspot.com,La Seu d'Urgell,Província de Lleida,Bellestar
+15,ED1YBA,AVILA,1,40.47618,-4.80318,AVILA ED1YBA,10,Castille and León,430.6000,438.2000,,Ávila,Provincia de Ávila,Avila
+15,ED1ZBC,Pico Los Resquilones,1,43.39476,-4.82709,Pico Los Resquilones ED1ZBC,15,Asturias,430.9250,438.5250,www.raenac.net,Posada,Province of Asturias,Pico Los Resquilones
+45,ED3ZAQ,Castellar del Valles,1,41.62927,2.10139,Castellar del Valles (Barcelona) ED3ZAQ,10,Catalonia,430.9250,438.5250,www.ea3abn.com,Castellar del Vallès,Província de Barcelona,Castellar Del Valles
+50,ED2ZAH,La Muela,1,41.59222,-1.09841,La Muela ED2ZAH,20,Aragon,430.8000,438.4000,,La Muela,Provincia de Zaragoza,La Muela
+16,ED1ZAR,Puentes de García Rodríguez,1,43.42265,-7.99571,Fontardion - As Pontes ED1ZAR,20,Galicia,430.9000,438.5000,www.radioclubfene.net,As Pontes de García Rodríguez,Provincia da Coruña,Puentes De García Rodríguez
+15,ED1ZAB,Salamanca,1,40.95058,-5.66852,Salamanca ED1ZAB,12,Castille and León,430.9000,438.5000,,Salamanca,Provincia de Salamanca,
+15,ED2ZAG,Arrieta,1,43.3697,-2.7628,Arrieta ED2ZAG,10,Basque Country,430.6500,438.2500,https://radio.xreflector.es,Errigoiti,Bizkaia,Arrieta
+20,ED3ZAG,Garraf,1,41.2873,1.7003,Garraf ED3ZAG,10,Catalonia,430.6375,438.2375,www.radioaficionats.com,Sitges,Província de Barcelona,Garraf
+100,ED6ZAD,Ibiza Island,1,38.957,1.407,Ibiza Island ED6ZAD,15,Balearic Islands,430.6500,438.2500,http://www.urib.net,Cami Vell de Sant Mateu,Illes Balears,Ibiza Island
+130,ED2YAV,Bilbao,1,43.2535,-2.911,Bilbao ED2YAV,5,Basque Country,430.8000,438.4000,mmdvmrepeater.ddns.net:88,Bilbao,Bizkaia,
+12,ED3YAU,Salardu,1,42.692,0.974,Salardu ED3YAU,10,Catalonia,430.6250,438.2250,www.urcat.cat,Vielha,Província de Lleida,Salardu
+0,ED5YAT,Aguilas,10,37.4271,-1.5467,Aguilas ED5YAT,10,Murcia,145.0250,145.6250,https://www.qrz.com/db/ED5YAT,Águilas,Murcia,Aguilas
+145,ED7ZAF,El Ejido,1,36.77551,-2.81236,El Ejido ED7ZAF,5,Andalusia,430.7000,438.3000,,El Ejido,Almería,El Ejido
+0,ED8ZAB,Telde IL28GC,1,27.95299,-15.513,Telde IL28GC ED8ZAB,1,Canary Islands,430.6500,438.2500,http://www.mw0mwz.co.uk/pi-star/,Telde,Provincia de Las Palmas,Il28Gc
+25,ED1ZBF,Cangas de Onís,1,43.31945,-5.11254,Pico Següenco ED1ZBF,15,Asturias,430.8750,438.4750,www.raenac.net,Amieva,Province of Asturias,Cangas De Onís
+25,ED7YAF,Estepona,1,36.48446,-5.20827,Estepona ED7YAF,25,Andalusia,431.2750,438.8750,,Estepona,Provincia de Málaga,
+30,ED1ZAK,Burgos - Cortes,1,42.3151,-3.6601,Cortes (Burgos) ED1ZAK,15,Castille and León,430.7500,438.3500,www.google.co.uk,Cardeñadijo,Provincia de Burgos,Burgos - Cortes
+26,ED1ZAX,Vilagarcia de Arousa - Xiabre,1,42.63176,-8.69902,Xiabre- Vilagarcia de Arousa ED1ZAX,20,Galicia,430.9250,438.5250,www.radioclubfene.net,Vilagarcía de Arousa,Provincia de Pontevedra,Vilagarcia De Arousa - Xiabre
+0,ED4YAS,Salvatierra,1,38.87659,-6.69855,Salvatierra ED4YAS,1,Extremadura,430.9000,438.5000,www.google.co.uk,Agurain / Salvatierra,Araba / Álava,Salvatierra
+20,ED7ZAL,Sevilla,1,37.34771,-6.04962,IM77AJ ED7ZAL,10,Andalusia,430.8250,438.4250,http://www.ea7urs.es/,Sevilla,Provincia de Sevilla,
+10,ED4ZAA,La Cabrera,1,40.87916,-3.60028,La Cabrera ED4ZAA,10,Madrid,430.8750,438.4750,https://ea4ura.es/,La Cabrera,Provincia de Madrid,La Cabrera
+12,ED7ZAH,Almería,1,36.865,-2.4472,ALMERIA IM86su ED7ZAH,10,Andalusia,430.8250,438.4250,,Almería,,
+8,ED1ZAW,León,1,42.85296,-5.19411,LEON ED1ZAW,25,Castille and León,430.8000,438.4000,www.ea1url.es,León,Provincia de León,
+15,ED2ZAD,Arrieta,1,43.3702,-2.76338,Arrieta - Bizkaia ED2ZAD,20,Basque Country,430.6250,438.2250,,Errigoiti,Bizkaia,Arrieta
+400,ED4YAP,CÁCERES,1,39.46746,-6.37864,CÁCERES ED4YAP,10,Extremadura,431.4000,439.0000,https://www.qrz.com/db/ea4grr,Cáceres,Provincia de Cáceres,
+42,ED4ZAE,Monte las Cruces,1,40.15406,-4.74348,Monte las Cruces ED4ZAE,1,Castille-La Mancha,430.6250,438.2250,http://blog.ea4ura.es,Grado,Province of Asturias,Monte Las Cruces
+25,ED3ZAS,Esparreguera JN01WM,1,41.55364,1.80051,Esparreguera JN01WM ED3ZAS,10,Catalonia,430.9000,438.5000,www.ea3spain.es,Esparreguera,Província de Barcelona,Jn01Wm
+22,ED3YAP,ROCACORBA GIRONA,1,42.0707,2.68649,ROCACORBA GIRONA ED3YAP,14,Catalonia,430.9125,438.5125,http://www.qrz.com/db/ED3YAP,Sant Miquel de Campmajor,Província de Girona,Rocacorba Girona
+40,ED1ZAY,Pico Gorfoli,1,43.49129,-5.94252,Pico Gorfoli ED1ZAY,15,Asturias,430.7000,438.3000,www.raenac.net,Illas,Province of Asturias,Pico Gorfoli
+0,ED7YAU,Sanlucar Bda,1,36.80192,-5.94267,Sanlucar Bda ED7YAU,1,Andalusia,431.0000,438.6000,ea7dyyhblink.duckdns.net:8080,Sanlúcar de Barrameda,Provincia de Cádiz,Sanlucar Bda
+15,ED5ZAD,Petrer,1,38.4475,-0.72722,Petrer ED5ZAD,15,Valencia,431.5750,439.1750,www.ea5rci.com,Elda,Provincia de Alicante,Petrer
+6,ED7ZAO,Tarifa,1,36.09803,-5.54112,IM76FC (Tarifa) ED7ZAO,25,Andalusia,430.9250,438.5250,,Tarifa,Provincia de Cádiz,
+0,ED1ZBK,Belmonte,1,43.34166,-6.2355599999999995,Belmonte ED1ZBK,1,Asturias,430.7750,438.3750,ureoviedo.es,Belmonte,Provincia de Cuenca,
+576,ED7YBB,ANDUJAR  JAEN,1,38.08898,-3.99821,ANDUJAR  JAEN ED7YBB,1,Andalusia,430.9000,438.5000,https://www.qrz.com/db/ED7YBB,Andújar,Provincia de Jaén,Andujar  Jaen
+15,ED2ZAE,Gasteiz,1,42.79453,-2.73621,Gasteiz ED2ZAE,20,Basque Country,430.9000,438.5000,www.ea2rcf.org,Gasteiz / Vitoria,Araba / Álava,Gasteiz
+118,ED3ZAN,Figueres,1,42.27058,2.95247,Figueres ED3ZAN,20,Catalonia,144.9875,145.5875,,Figueres,Província de Girona,
+20,ED8ZAH,Montaña Guaza,1,28.05247,-16.69488,Montaña Guaza ED8ZAH,25,Canary Islands,430.8000,438.4000,www.urecttenerife.es,Arona,Provincia de Santa Cruz de Tenerife,Montaña Guaza
+500,ED6ZAA,San Salvador Mallorc,1,39.45516,3.18532,San Salvador Mallorc ED6ZAA,15,Balearic Islands,430.6500,438.2500,http://www.mw0mwz.co.uk/pi-star/,San Salvador Mallorc,,San Salvador Mallorc
+30,ED1ZBB,Palencia,1,41.97641,-4.55055,Palencia ED1ZBB,15,Castille and León,430.9250,438.5250,www.aprpalencia.es,Palencia,Provincia de Palencia,
+50,ED2ZAA,Zaragoza (Spain),1,41.63514,-0.89969,Zaragoza (Spain) ED2ZAA,25,Aragon,430.6000,438.2000,www.urez.org,Zaragoza,Provincia de Zaragoza,(Spain)
+10,ED3YAN,Garraf,1,41.24182,1.68821,Garraf - JN01uf28 ED3YAN,10,Catalonia,430.9500,430.9500,www.urcat.cat,Sitges,Província de Barcelona,Garraf
+0,ED3YAN,Barcelona,1,41.37377,2.14113,Barcelona JN11BI79 ED3YAN,1,Catalonia,433.5750,433.5750,ea3mm.org,Barri Gòtic,Província de Barcelona,Barcelona
+37,ED2YAR,Moreal,1,42.69607,-1.53144,MOREAL-NAVARRA ED2YAR,25,Navarre,430.7000,438.3000,Higa de monreal,Albuñol,Provincia de Granada,Moreal
+16,ED4ZAG,Villaverde,1,40.3329,-3.7051,Villaverde ED4ZAG,10,Madrid,430.7000,438.3000,https://ea4ura.es/,Villaverde,Provincia de Madrid,
+16,ED4ZAG,Poligono Villaverde,1,40.3329,-3.7051,Poligono Villaverde ED4ZAG,10,Madrid,430.7000,438.3000,http://ea4ura.radio/,Villaverde,Provincia de Madrid,Poligono
+9,ED4ZAH,Spain,1,40.71423,-4.13811,Spain ED4ZAH,1,Madrid,430.7250,438.3250,www.google.es,Villarta de los Montes,Provincia de Badajoz,Spain
+20,ED8ZAG,Bolico,1,28.31107,-16.82339,Bolico ED8ZAG,25,Canary Islands,430.8250,438.4250,www.urecttenerife.es,Santiago del Teide,Provincia de Santa Cruz de Tenerife,Bolico
+12,ED1YAF,Cebreros,1,40.46266,-4.46866,Cebreros ED1YAF,5,Castille and León,430.7500,438.3500,http://www.iberradio.es,Cebreros,Provincia de Ávila,
+15,ED5ZAG,BENIDORM,1,38.55899,-0.1019999999999999,BENIDORM ED5ZAG,10,Valencia,430.6750,438.2750,emergencias.ure.es,Benidorm,Provincia de Alicante,
+20,ED4ZAF,Coslada,1,40.41813,-3.55344,EA4RCH - COSLADA ED4ZAF,21,Madrid,430.9000,438.5000,http://www.radioclubhenares.org,Coslada,Provincia de Madrid,
+5,ED5ZAL,La Coronilla,1,38.63052,-2.35946,La Coronilla ED5ZAL,15,Castille-La Mancha,430.6250,438.2250,https://radioclubalbacete.blog,Trespaderne,Provincia de Burgos,La Coronilla
+0,ED3YBD,Molins de Rei,1,41.4183,1.9869,Molins de Rei-JN01XK ED3YBD,1,Catalonia,431.7500,439.3500,https://www.qrz.com/db/ED3YBD,Molins de Rei,Província de Barcelona,Molins De Rei
